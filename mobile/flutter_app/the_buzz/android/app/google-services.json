@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "39150556762",
+    "project_id": "xxxx-xxxx13",
+    "storage_bucket": "xxxx-xxxx13.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39150556762:android:f995b9a7c3c9345c0c6a63",
+        "android_client_info": {
+          "package_name": "com.example.the_buzz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "39150556762-c5dflvrkv6u0i5uqk24rlf88uq6m2l3t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.the_buzz",
+            "certificate_hash": "342cd48ff5f8b6eb0524fa8d4f7fda844af5b507"
+          }
+        },
+        {
+          "client_id": "39150556762-piiufvg8m8s211prqnrcfn79cjaqucqu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.the_buzz",
+            "certificate_hash": "7e49771c2e4a6dc084794b254ed1ebba6e91985d"
+          }
+        },
+        {
+          "client_id": "39150556762-4ior3s2e6gd2sfk16uoba6nv2n05k8b9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYfGOeMelaDyFEJSNYiY0Ov5tzgYvB07I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "39150556762-4ior3s2e6gd2sfk16uoba6nv2n05k8b9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
